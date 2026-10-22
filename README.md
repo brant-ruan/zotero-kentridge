@@ -1,11 +1,11 @@
 # Zotero Kentridge
 
-[![zotero target version](https://img.shields.io/badge/Zotero-8%20%26%209.0-green?style=flat-square&logo=zotero&logoColor=CC2936)](https://www.zotero.org)
+[![zotero target version](https://img.shields.io/badge/Zotero-8%2C%209%20%26%2010.0-green?style=flat-square&logo=zotero&logoColor=CC2936)](https://www.zotero.org)
 [![Using Zotero Plugin Template](https://img.shields.io/badge/Using-Zotero%20Plugin%20Template-blue?style=flat-square&logo=github)](https://github.com/windingwind/zotero-plugin-template)
 
 Kentridge is a Zotero plugin for fetching and applying bibliographic metadata by title.
 
-The current build is intended for Zotero 8 and Zotero 9.0.x.
+The current build is intended for Zotero 8, Zotero 9, and Zotero 10.0.x.
 
 Release assets include both the installable `.xpi` package and `update.json` manifests used for plugin updates.
 

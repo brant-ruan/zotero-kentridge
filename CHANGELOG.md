@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, but condensed to match this repository's current release history.
 
+## [0.0.8] - 2026-10-22
+
+### Fixed
+
+- Allowed installation and updates on Zotero 10.0.x by raising `strict_max_version` to `10.0.*` in the add-on manifest and generated update manifests.
+- Verified plugin startup and initialization on Zotero 10.0.6 using an isolated test profile.
+- Updated the release workflow to publish update manifests at the fixed `release` URL used by installed plugins.
+
 ## [0.0.7] - 2026-05-18
 
 ### Changed

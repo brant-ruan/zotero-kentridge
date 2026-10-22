@@ -37,3 +37,15 @@ jobs:
           generate_release_notes: true
           draft: false
           prerelease: false
+
+      - name: Publish plugin update manifests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view release >/dev/null 2>&1; then
+            gh release create release --target "$GITHUB_SHA" \
+              --title "Plugin update manifests" \
+              --notes "Hosts the manifests used by Zotero to check for plugin updates." \
+              --latest=false
+          fi
+          gh release upload release .scaffold/build/update.json .scaffold/build/update-beta.json --clobber
